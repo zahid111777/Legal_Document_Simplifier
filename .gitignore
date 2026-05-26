@@ -1,0 +1,51 @@
+# Environment & secrets
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+
+# Keys and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+secrets.yaml
+secrets.yml
+
+# Project-specific private files
+code_explainer.md
+Legal_Document_Simplifier_Copilot_Prompt.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+
+# Uploads (may contain user documents)
+backend/uploads/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
